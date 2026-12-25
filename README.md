@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**jluwwfm/jluwwfm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My digital Literacy & AI Portfolio
+## About me
+ My name Vicheth LinhE,I am a student study at Cambodia Academy of Digital Technology in foundation year.
+## What I learned
+-Learn how to write good prompt to ask AI
+-know more about AI tools 
+-Understand more detail about Technology
+-AI tools for research and learning
+-Learn how to do reserch citation
+## Tools I used
+-NotebookLM: check the quote 
+-Semantic: find real papers
+-Perplexity:AI search with sources
+-Canva: for design
+  ## Contact
+ My email: vichethlinhe@gmail.com
